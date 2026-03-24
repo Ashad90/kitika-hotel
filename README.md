@@ -1,6 +1,6 @@
 # Kitika Hotel - Site Web Officiel
 
-Refonte complète du site du **Kitika Hotel** (Bangui, République Centrafricaine). Architecture moderne, design premium, performances optimisées.
+Refonte complète du site du **Kitika Hotel** (Bangui, République Centrafricaine). Architecture moderne, design premium, performances optimisées. Ce projet a été réalisé par Christ Redemona alias Ashad (Pseudo Dev).
 
 ## Structure du projet
 
