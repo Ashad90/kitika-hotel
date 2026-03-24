@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.turbo/
+node_modules/.cache/
+
+# Env 
+.env*
+.env
+
+# Debug
+npm-debug.log*

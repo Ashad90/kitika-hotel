@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+/* Scan explicite : évite des utilitaires manquants (surtout sur chemins OneDrive / dev mobile). */
+@source "../**/*.{js,ts,jsx,tsx,mdx}";
+
+@theme inline {
+  --color-kitika-bg: #f9f9f9;
+  --color-kitika-gold: #dba765;
+  --color-kitika-gold-hover: #c9944a;
+  --font-title: "Iosevka", ui-monospace, monospace;
+  --font-body: "Roboto Flex", ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out;
+}
+
+@layer base {
+  :root {
+    --background: #f9f9f9;
+    --foreground: #1a1a1a;
+    --accent: #dba765;
+    --accent-hover: #c9944a;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-title);
+  }
+
+  button, a, [role="button"], select {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* CSS pur (pas @apply) : évite les échecs de compilation Tailwind v4 sur certaines configs */
+  .kitika-page {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 1200px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  @media (min-width: 640px) {
+    .kitika-page {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .kitika-page {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+  .kitika-section-y {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+  @media (min-width: 1024px) {
+    .kitika-section-y {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+    }
+  }
+
+  /* Formulaires & médias : angles droits (comme les boutons) + ombre unifiée */
+  .kitika-form-card {
+    border-radius: 0;
+    border: 1px solid rgba(219, 167, 101, 0.5);
+    background-color: #fff;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  }
+  .kitika-field {
+    border-radius: 0;
+  }
+  .kitika-media-surface {
+    border-radius: 0;
+    border: 1px solid #dba765;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  }
+
+  /* Restauration — Horaires : CSS pur (icône + titre sur une ligne, détails alignés au titre) */
+  .kitika-hours-strip {
+    margin-top: 6rem;
+    padding: 4rem 1rem;
+    background-color: #f9f9f9;
+    border-top: 1px solid rgba(219, 167, 101, 0.2);
+    border-bottom: 1px solid rgba(219, 167, 101, 0.2);
+  }
+  @media (min-width: 640px) {
+    .kitika-hours-strip {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .kitika-hours-strip {
+      margin-top: 7rem;
+      padding: 5rem 2rem;
+    }
+  }
+  .kitika-hours-inner {
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .kitika-hours-h2 {
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    line-height: 1.25;
+    text-align: center;
+    margin: 0 0 2rem;
+    color: var(--foreground);
+  }
+  @media (min-width: 768px) {
+    .kitika-hours-h2 {
+      font-size: 1.875rem;
+    }
+  }
+  .kitika-hours-grid {
+    display: grid;
+    gap: 2.5rem;
+    margin-bottom: 2rem;
+    color: #4b5563;
+  }
+  @media (min-width: 640px) {
+    .kitika-hours-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+    }
+  }
+  .kitika-hours-col {
+    text-align: left;
+  }
+  .kitika-hours-heading-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .kitika-hours-icon-wrap {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    color: #dba765;
+  }
+  .kitika-hours-icon-wrap svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+    stroke: #dba765;
+  }
+  .kitika-hours-h3 {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #dba765;
+  }
+  @media (min-width: 768px) {
+    .kitika-hours-h3 {
+      font-size: 1.25rem;
+    }
+  }
+  .kitika-hours-lines {
+    margin-top: 0.5rem;
+    padding-left: 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: #4b5563;
+  }
+  .kitika-hours-lines p {
+    margin: 0;
+  }
+  .kitika-hours-lines p + p {
+    margin-top: 0.25rem;
+  }
+  .kitika-hours-note {
+    margin: 0 0 1.5rem;
+    text-align: center;
+    color: #4b5563;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-inline: 0.25rem;
+  }
+  .kitika-hours-note-inner {
+    display: inline-block;
+    white-space: nowrap;
+    text-align: center;
+  }
+  .kitika-hours-note a {
+    color: #dba765;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .kitika-hours-note a:hover {
+    text-decoration: underline;
+  }
+  .kitika-hours-actions {
+    text-align: center;
+  }
+  .kitika-hours-btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: #dba765;
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+  }
+  .kitika-hours-btn:hover {
+    background-color: #c9944a;
+  }
+
+  .kitika-map-iframe {
+    border: 0;
+  }
+}

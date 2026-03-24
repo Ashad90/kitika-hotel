@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+/* Aligné sur le frontend : scan Tailwind + mêmes breakpoints (sm/md/lg/xl/2xl). */
+@source "../**/*.{js,ts,jsx,tsx,mdx}";
+
+@theme inline {
+  --color-kitika-bg: #f9f9f9;
+  --color-kitika-gold: #dba765;
+  --color-kitika-gold-hover: #c9944a;
+  /* Admin — maquette type IKOUE : sidebar claire, zone principale off-white */
+  --color-kitika-admin-sidebar: #111827;
+  --color-kitika-admin-sidebar-light: #f3f4f6;
+  --color-kitika-admin-canvas: #f5f5f7;
+  --font-title: "Iosevka", ui-monospace, monospace;
+  --font-body: "Roboto Flex", ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out;
+}
+
+@layer base {
+  :root {
+    --background: #f9f9f9;
+    --foreground: #1a1a1a;
+    --accent: #dba765;
+    --accent-hover: #c9944a;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-title);
+  }
+
+  button,
+  a,
+  [role="button"],
+  select {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* Même grille / espacements que le site public (kitika-page) */
+  .kitika-page {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 1200px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  @media (min-width: 640px) {
+    .kitika-page {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .kitika-page {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+  .kitika-section-y {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+  @media (min-width: 1024px) {
+    .kitika-section-y {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+    }
+  }
+
+  /* Conteneur de page admin : même silhouette que les cartes frontend, sans ombre */
+  .kitika-admin-page-panel {
+    border-radius: 0;
+    border: 1px solid rgba(219, 167, 101, 0.5);
+    background-color: #fff;
+  }
+
+  /* Carte liste (admin) : bordure or comme le frontend, sans box-shadow */
+  .kitika-admin-card-flat {
+    border-radius: 0;
+    border: 1px solid rgba(219, 167, 101, 0.45);
+    background-color: #fff;
+  }
+
+  /* Mêmes ombres / bordures que le frontend (cartes, médias) */
+  .kitika-form-card {
+    border-radius: 0;
+    border: 1px solid rgba(219, 167, 101, 0.5);
+    background-color: #fff;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  }
+  .kitika-field {
+    border-radius: 0;
+  }
+  .kitika-media-surface {
+    border-radius: 0;
+    border: 1px solid #dba765;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  }
+
+  /* Shell admin : barre latérale pleine hauteur viewport (desktop) */
+  .kitika-admin-shell {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+  @media (min-width: 768px) {
+    .kitika-admin-shell {
+      height: 100vh;
+      height: 100dvh;
+      max-height: 100vh;
+      max-height: 100dvh;
+      overflow: hidden;
+    }
+  }
+
+  /* Zone de travail admin : pleine largeur responsive */
+  .kitika-admin-main {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  @media (min-width: 640px) {
+    .kitika-admin-main {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .kitika-admin-main {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+}

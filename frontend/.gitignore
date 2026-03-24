@@ -1,0 +1,12 @@
+# Dépendances & build (évite cache corrompu / sync OneDrive)
+node_modules/
+.next/
+out/
+.turbo/
+node_modules/.cache/
+
+# Env local
+.env*.local
+
+# Debug
+npm-debug.log*
