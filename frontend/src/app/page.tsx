@@ -8,9 +8,9 @@ import { MapSection } from "@/components/ui/MapSection";
 
 /** Liens réseaux du hero — à adapter (variables NEXT_PUBLIC_SOCIAL_* dans .env.local si besoin). */
 const HERO_SOCIAL_URLS = {
-  facebook: process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK_URL ?? "https://www.facebook.com/",
+  facebook: process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK_URL ?? "https://www.facebook.com/kitikahotel/",
   whatsapp: process.env.NEXT_PUBLIC_SOCIAL_WHATSAPP_URL ?? "https://wa.me/23672401919",
-  instagram: process.env.NEXT_PUBLIC_SOCIAL_INSTAGRAM_URL ?? "https://www.instagram.com/",
+  instagram: process.env.NEXT_PUBLIC_SOCIAL_INSTAGRAM_URL ?? "https://www.instagram.com/kitika.hotel/",
 } as const;
 
 const heroSocialLinkClass =

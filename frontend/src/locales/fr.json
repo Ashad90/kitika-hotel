@@ -46,7 +46,7 @@
   "contact": {
     "title": "Contact & Accès",
     "subtitle": "Nous sommes à votre disposition",
-    "priorityNumber": "Numéro prioritaire",
+    "priorityNumber": "Pour plus de détails, contactez le",
     "email": "kitikareservation@gmail.com",
     "address": "Adresse",
     "addressFull": "Avenue de l'Indépendance, en face du Ministère de l'Agriculture, à côté de l'ambassade du Maroc. Bangui, République Centrafricaine",
@@ -149,7 +149,7 @@
     "phone": "Téléphone",
     "phonePlaceholder": "+236 72 40 19 19",
     "submit": "Réserver maintenant",
-    "priorityNumber": "Numéro prioritaire :",
+    "priorityNumber": "Pour plus de détails, contactez le",
     "errorArrivalRequired": "Date d'arrivée requise",
     "errorDepartureRequired": "Date de départ requise",
     "errorDepartureAfterArrival": "Le départ doit être après l'arrivée",

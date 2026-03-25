@@ -19,12 +19,12 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Kitika Hotel | Hôtel de Charme à Bangui, Centrafrique",
+  title: "Kitika Hotel | Bangui, Centrafrique",
   description:
     "Hôtel de charme à Bangui, République Centrafricaine. Hébergements de luxe, restaurant, services premium. Réservez votre séjour.",
   keywords: ["Hôtel Bangui", "Hébergement RCA", "Séjour Centrafrique", "Kitika Hotel"],
   openGraph: {
-    title: "Kitika Hotel | Hôtel de Charme à Bangui",
+    title: "Kitika Hotel | Bangui, RCA",
     description: "Hébergements de luxe, restaurant, services premium en République Centrafricaine.",
   },
 };
