@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { BookingWidget } from "@/components/ui/BookingWidget";
+import { Check } from "lucide-react";
 
 const rooms = [
   {
@@ -123,7 +124,7 @@ export default function ChambresPage() {
                 <ul className="space-y-2 mb-8">
                   {room.featureKeys.map((key) => (
                     <li key={key} className="flex items-center gap-2 text-gray-700">
-                      <span className="text-kitika-gold">✓</span> {t(key)}
+                      <Check className="w-4 h-4 text-kitika-gold shrink-0" /> {t(key)}
                     </li>
                   ))}
                 </ul>

@@ -3,27 +3,28 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { Waves, Van, Wifi, Wind } from "lucide-react";
 
 const services = [
   {
     titleKey: "services.items.outdoorPool",
     descKey: "services.items.outdoorPoolDesc",
-    icon: "🏊",
+    icon: <Waves className="w-8 h-8 text-kitika-gold" />,
   },
   {
     titleKey: "services.items.airportShuttle",
     descKey: "services.items.airportShuttleDesc",
-    icon: "🚐",
+    icon: <Van className="w-8 h-8 text-kitika-gold" />,
   },
   {
     titleKey: "services.items.wifi",
     descKey: "services.items.wifiDesc",
-    icon: "🛜",
+    icon: <Wifi className="w-8 h-8 text-kitika-gold" />,
   },
   {
     titleKey: "services.items.ac",
     descKey: "services.items.acDesc",
-    icon: "❄️",
+    icon: <Wind className="w-8 h-8 text-kitika-gold" />,
   },
 ];
 
@@ -167,7 +168,7 @@ export default function ServicesPage() {
                 transition={{ delay: i * 0.1 }}
                 className="kitika-form-card p-8"
               >
-                <span className="text-3xl block mb-4">{s.icon}</span>
+                <div className="mb-4">{s.icon}</div>
                 <h3 className="font-(--font-title) text-lg mb-2">{t(s.titleKey)}</h3>
                 <p className="text-gray-600 text-sm">{t(s.descKey)}</p>
               </motion.div>

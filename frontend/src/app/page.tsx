@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { BookingWidget } from "@/components/ui/BookingWidget";
 import { MapSection } from "@/components/ui/MapSection";
+import { Van, Waves, Wifi, UtensilsCrossed } from "lucide-react";
 
 /** Liens réseaux du hero — à adapter (variables NEXT_PUBLIC_SOCIAL_* dans .env.local si besoin). */
 const HERO_SOCIAL_URLS = {
@@ -203,22 +204,22 @@ export default function HomePage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {[
               {
-                icon: "🚐",
+                icon: <Van className="w-8 h-8 text-kitika-gold mx-auto" />,
                 title: t("home.shuttleService"),
                 desc: t("home.shuttleServiceDesc"),
               },
               {
-                icon: "🏊",
+                icon: <Waves className="w-8 h-8 text-kitika-gold mx-auto" />,
                 title: t("home.outdoorPool"),
                 desc: t("home.outdoorPoolDesc"),
               },
               {
-                icon: "🛜",
+                icon: <Wifi className="w-8 h-8 text-kitika-gold mx-auto" />,
                 title: t("home.wifiSecure"),
                 desc: t("home.wifiSecureDesc"),
               },
               {
-                icon: "🍱",
+                icon: <UtensilsCrossed className="w-8 h-8 text-kitika-gold mx-auto" />,
                 title: t("home.breakfast"),
                 desc: t("home.breakfastDesc"),
               },
@@ -227,7 +228,7 @@ export default function HomePage() {
                 key={s.title}
                 className="kitika-form-card text-center p-8 lg:p-9 text-gray-900"
               >
-                <span className="text-3xl block mb-3">{s.icon}</span>
+                <div className="mb-3">{s.icon}</div>
                 <h3 className="font-(--font-title) text-lg mb-2">{s.title}</h3>
                 <p className="text-gray-600 text-sm">{s.desc}</p>
               </div>
