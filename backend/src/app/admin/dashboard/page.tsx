@@ -183,16 +183,15 @@ export default function DashboardHomePage() {
 
         {/* Notifications */}
         <div className="kitika-form-card p-6">
-          <div className="flex justify-between items-center mb-4">
-            <h3 className="font-[var(--font-title)] text-lg text-gray-900">Notifications</h3>
-            <div className="flex gap-2">
+          <div className="mb-4">
+            <h3 className="font-[var(--font-title)] text-lg text-gray-900 mb-3">Notifications</h3>
+            <div className="flex gap-4">
               <a
                 href="/admin/dashboard/reservations"
                 className="text-sm text-[#dba765] hover:underline"
               >
                 Réservations
               </a>
-              <span className="text-gray-300">|</span>
               <a
                 href="/admin/dashboard/notifications"
                 className="text-sm text-[#dba765] hover:underline"
