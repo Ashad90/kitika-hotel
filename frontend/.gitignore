@@ -7,6 +7,8 @@ node_modules/.cache/
 
 # Env local
 .env*.local
+.env*
+.env
 
 # Debug
 npm-debug.log*
