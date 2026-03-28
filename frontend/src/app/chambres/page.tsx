@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { BookingWidget } from "@/components/ui/BookingWidget";
 import { Check } from "lucide-react";
 
 const rooms = [
@@ -75,21 +74,6 @@ export default function ChambresPage() {
           >
             {t("rooms.pageSubtitle")}
           </motion.p>
-        </div>
-      </section>
-
-      <section className="py-16 lg:py-20">
-        <div className="kitika-page">
-          <div className="max-w-3xl mx-auto">
-            <motion.div
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true }}
-              className="mb-12"
-            >
-              <BookingWidget />
-            </motion.div>
-          </div>
         </div>
       </section>
 
