@@ -5,7 +5,7 @@
     "restaurant": "Restauración",
     "reservation": "Reserva",
     "services": "Servicios",
-    "news": "Noticias",
+    "news": "Blog",
     "contact": "Contacto",
     "book": "Reservar",
     "menuAria": "Menú",
@@ -97,7 +97,7 @@
     "rooms": "Habitaciones",
     "reservation": "Reserva",
     "services": "Servicios",
-    "news": "Noticias",
+    "news": "Blog",
     "contactLink": "Contacto"
   },
   "booking": {
@@ -283,12 +283,12 @@
     }
   },
   "news": {
-    "pageTitle": "Noticias y Descubrimientos",
-    "heroImageAlt": "Noticias - Kitika Hotel Bangui",
+    "pageTitle": "Blog — Eventos y actividades",
+    "heroImageAlt": "Blog - Kitika Hotel Bangui",
     "loading": "Cargando...",
     "noArticles": "Ningún artículo por el momento.",
     "imageFallback": "Imagen",
-    "backToNews": "Volver a noticias",
+    "backToNews": "Volver al blog",
     "articleNotFound": "Artículo no encontrado."
   },
   "map": {

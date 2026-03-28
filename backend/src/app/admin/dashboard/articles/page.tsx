@@ -83,7 +83,7 @@ export default function ArticlesPage() {
           >
             <p className="font-(--font-title) text-gray-800 text-base sm:text-lg">Aucun article pour le moment</p>
             <p className="text-sm text-gray-500 max-w-md">
-              Créez un premier article pour qu&apos;il apparaisse ici et sur la page Actualités du site.
+              Créez un premier article pour qu&apos;il apparaisse ici et sur la page Blog du site.
             </p>
             <Link
               href="/admin/dashboard/articles/new"

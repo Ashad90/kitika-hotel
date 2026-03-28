@@ -208,7 +208,7 @@ export default function NewArticlePage() {
         <div className="space-y-8 xl:sticky xl:top-4">
           <div>
             <h3 className="font-(--font-title) text-lg text-gray-900 mb-3">Aperçu liste (carte)</h3>
-            <p className="text-xs text-gray-500 mb-4">Même rendu que la grille Actualités du site.</p>
+            <p className="text-xs text-gray-500 mb-4">Même rendu que la grille Blog du site.</p>
             <ArticleListPreview
               title={title}
               excerpt={excerpt}

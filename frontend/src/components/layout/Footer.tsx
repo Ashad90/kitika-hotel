@@ -8,7 +8,7 @@ const footerLinks = [
   { href: "/chambres", key: "footer.rooms" },
   { href: "/reservation", key: "footer.reservation" },
   { href: "/services", key: "footer.services" },
-  { href: "/actualites", key: "footer.news" },
+  { href: "/blog", key: "footer.news" },
   { href: "/contact", key: "footer.contactLink" },
 ];
 

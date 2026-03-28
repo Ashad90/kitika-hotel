@@ -4,7 +4,7 @@ function isVideoUrl(url: string): boolean {
   return /\.(mp4|webm|ogg)(\?|$)/i.test(url) || url.includes("video/");
 }
 
-/** Aperçu carte — mêmes classes que le frontend /actualites (liste). */
+/** Aperçu carte — mêmes classes que le frontend /blog (liste). */
 export function ArticleListPreview({
   title,
   excerpt,

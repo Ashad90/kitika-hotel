@@ -70,7 +70,7 @@ bun dev                # http://localhost:3000
 | `/chambres` | Catalogue chambres & suites |
 | `/restauration` | Restaurant & bar |
 | `/services` | Services & événements |
-| `/actualites` | Articles publiés par l'admin |
+| `/blog` | Articles / événements publiés par l'admin (redirect `/actualites` → `/blog`) |
 | `/contact` | Formulaire, POI, FAQ |
 
 ## Design system

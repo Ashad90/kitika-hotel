@@ -8,7 +8,7 @@ import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 
 const mainNavLinks = [
   { href: "/", key: "nav.home" },
-  { href: "/actualites", key: "nav.news" },
+  { href: "/blog", key: "nav.news" },
   { href: "/contact", key: "nav.contact" },
 ];
 
@@ -24,7 +24,7 @@ const navLinksMobile = [
   { href: "/restauration", key: "nav.restaurant" },
   { href: "/reservation", key: "nav.reservation" },
   { href: "/services", key: "nav.services" },
-  { href: "/actualites", key: "nav.news" },
+  { href: "/blog", key: "nav.news" },
   { href: "/contact", key: "nav.contact" },
 ];
 

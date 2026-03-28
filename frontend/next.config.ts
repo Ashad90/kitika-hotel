@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      { source: "/actualites", destination: "/blog", permanent: true },
+      { source: "/actualites/:slug", destination: "/blog/:slug", permanent: true },
+    ];
+  },
   images: {
     unoptimized: true,
   },

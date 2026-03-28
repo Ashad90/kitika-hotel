@@ -8,8 +8,8 @@ export async function revalidateFrontendArticlePaths(slug?: string | null): Prom
   const secret = process.env.REVALIDATE_SECRET?.trim() || process.env.FRONTEND_REVALIDATE_SECRET?.trim();
   if (!base || !secret) return;
 
-  const paths = ["/actualites"];
-  if (slug) paths.push(`/actualites/${slug}`);
+  const paths = ["/blog"];
+  if (slug) paths.push(`/blog/${slug}`);
 
   const url = `${base.replace(/\/$/, "")}/api/revalidate`;
   try {

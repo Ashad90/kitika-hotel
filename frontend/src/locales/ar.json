@@ -5,7 +5,7 @@
     "restaurant": "المطعم",
     "reservation": "الحجز",
     "services": "الخدمات",
-    "news": "الأخبار",
+    "news": "المدوّنة",
     "contact": "اتصل بنا",
     "book": "احجز",
     "menuAria": "القائمة",
@@ -97,7 +97,7 @@
     "rooms": "الغرف",
     "reservation": "الحجز",
     "services": "الخدمات",
-    "news": "الأخبار",
+    "news": "المدوّنة",
     "contactLink": "اتصل بنا"
   },
   "booking": {
@@ -283,12 +283,12 @@
     }
   },
   "news": {
-    "pageTitle": "الأخبار والاكتشافات",
-    "heroImageAlt": "الأخبار - فندق كيتيكا بانغي",
+    "pageTitle": "المدوّنة — فعاليات وأنشطة",
+    "heroImageAlt": "المدوّنة - فندق كيتيكا بانغي",
     "loading": "جاري التحميل...",
     "noArticles": "لا توجد مقالات في الوقت الحالي.",
     "imageFallback": "صورة",
-    "backToNews": "العودة إلى الأخبار",
+    "backToNews": "العودة إلى المدوّنة",
     "articleNotFound": "المقال غير موجود."
   },
   "map": {

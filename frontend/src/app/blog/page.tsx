@@ -19,7 +19,7 @@ interface Article {
   createdAt: string;
 }
 
-export default function ActualitesPage() {
+export default function BlogPage() {
   const { t, locale } = useLanguage();
   const [articles, setArticles] = useState<Article[]>([]);
   const [loading, setLoading] = useState(true);
@@ -71,7 +71,7 @@ export default function ActualitesPage() {
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.1 }}
                 >
-                  <Link href={`/actualites/${article.slug}`} className="block group kitika-form-card overflow-hidden">
+                  <Link href={`/blog/${article.slug}`} className="block group kitika-form-card overflow-hidden">
                     <div className="relative h-56 overflow-hidden">
                       {article.coverImage ? (
                         <Image

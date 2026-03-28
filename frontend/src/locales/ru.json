@@ -5,7 +5,7 @@
     "restaurant": "Ресторан",
     "reservation": "Бронирование",
     "services": "Услуги",
-    "news": "Новости",
+    "news": "Блог",
     "contact": "Контакты",
     "book": "Забронировать",
     "menuAria": "Меню",
@@ -97,7 +97,7 @@
     "rooms": "Номера",
     "reservation": "Бронирование",
     "services": "Услуги",
-    "news": "Новости",
+    "news": "Блог",
     "contactLink": "Контакты"
   },
   "booking": {
@@ -283,12 +283,12 @@
     }
   },
   "news": {
-    "pageTitle": "Новости и открытия",
-    "heroImageAlt": "Новости - Kitika Hotel Банги",
+    "pageTitle": "Блог — События и мероприятия",
+    "heroImageAlt": "Блог - Kitika Hotel, Банги",
     "loading": "Загрузка...",
     "noArticles": "Пока нет статей.",
     "imageFallback": "Изображение",
-    "backToNews": "Назад к новостям",
+    "backToNews": "Назад в блог",
     "articleNotFound": "Статья не найдена."
   },
   "map": {

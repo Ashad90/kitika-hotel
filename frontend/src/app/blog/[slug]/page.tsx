@@ -64,7 +64,7 @@ export default function ArticlePage() {
     <div className="kitika-section-y">
       <div className="kitika-page">
         <div className="max-w-3xl mx-auto w-full">
-        <Link href="/actualites" className="text-kitika-gold hover:underline mb-8 inline-block">
+        <Link href="/blog" className="text-kitika-gold hover:underline mb-8 inline-block">
           ← {t("news.backToNews")}
         </Link>
         {article.coverImage && (
